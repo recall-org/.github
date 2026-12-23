@@ -1,8 +1,8 @@
 # How did we fix this last time?
 
-Type a few words from the error message into [Recall](https://github.com/samzong/Recall). Find the original fix in your local chats with Claude Code, Codex, Cursor, and [other tools](https://github.com/samzong/Recall#support).
+Type a few words from the error message into [Recall](https://github.com/recall-org/Recall). Find the original fix in your local chats with Claude Code, Codex, Cursor, and [other tools](https://github.com/recall-org/Recall#support).
 
-**[Install with Homebrew](https://github.com/samzong/Recall#install)** · [All downloads](https://github.com/samzong/Recall/releases/latest)
+**[Install with Homebrew](https://github.com/recall-org/Recall#install)** · [All downloads](https://github.com/recall-org/Recall/releases/latest)
 
 ---
 
